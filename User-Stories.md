@@ -10,46 +10,54 @@ Przewidywany czas: 1 dzień.
 
 Przewidywany czas: 3 dni.
 
-## IV **Użytkownik może wczytać dokument z serwera.**
+## IV **Użytkownik może wyświetlić listę swoich dokumentów.**
+
+Przewidywany czas 2 dni.
+
+## V **Użytkownik może wczytać dokument z serwera.**
 
 Przewidywany czas: 2 dni.
 
-## V **Użytkownik może wyświetlić narzędnik i formatować dokument.**
+## VI **Użytkownik może wyświetlić narzędnik i formatować dokument.**
 
 Przewidywany czas: 2 tygodnie.
 
-## VI **Użytkownik może pracować w trybie offline.**
+## VII **Użytkownik może zsynchronizować zmiany w dokumencie dokonane w trybie offline z serwerem.**
 
 Przewidywany czas: 1 tydzień.
 
-## VII **Użytkownik może założyć konto.**
+## VIII **Użytkownik może założyć konto.**
 
 Przewidywany czas: 2 dni.
 
-## VIII **Użytkownik może logować się na swoje konto i tworzyć dokumenty przypisane do konta.**
+## IX **Użytkownik może logować się na swoje konto i tworzyć dokumenty przypisane do konta.**
 
 Przewidywany czas: 1 tydzień.
 
-## IX **Użytkownik może wysyłać zaproszenie do edycji dokumentu.**
+## X **Użytkownik może wysyłać zaproszenie do edycji dokumentu.**
 
 Przewidywany czas: 2 dni.
 
-## X **Użytkownik może wstawiać obrazki do dokumentu.**
+## XI **Użytkownik może wstawiać obrazki do dokumentu.**
 
 Przewidywany czas: 3 dni.
 
-## XI **Użytkownik może zaimportować dokument popularnego rozszerzenia z dysku.**
+## XII **Użytkownik może zaimportować dokument popularnego rozszerzenia z dysku.**
 
 Przewidywany czas: 3 dni.
 
-## XII **Użytkownik może wyeksportować dokument do popularnego rozszerzenia na dysk.**
+## XIII **Użytkownik może wyeksportować dokument do popularnego rozszerzenia na dysk.**
 
 Przewidywany czas: 3 dni.
 
-## XIII **Użytkownik może obsługiwać dokumenty z googledocs poprzez edytor.**
+## XIV **Użytkownik może przeglądać google drive w celu znalezienia dokumentów w chmurze.**
+
+Przewidywany czas: 4 dni.
+
+## XV **Użytkownik może otwierać dokumenty z dysku google.**
 
 Przewidywany czas: 1 tydzień.
 
-## XIV **Użytkownik może zapisywać dokumenty na dysk google.**
+## XVI **Użytkownik może zapisywać dokumenty na dysk google.**
 
 Przewidywany czas: 3 dni.
