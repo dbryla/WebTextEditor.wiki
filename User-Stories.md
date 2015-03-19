@@ -18,7 +18,7 @@ Przewidywany czas 2 dni.
 
 Przewidywany czas: 2 dni.
 
-## VI **Użytkownik może wyświetlić narzędnik i formatować dokument.**
+## VI **Użytkownik może formatować dokument za pomocą widocznego narzędnika.**
 
 Przewidywany czas: 2 tygodnie.
 
