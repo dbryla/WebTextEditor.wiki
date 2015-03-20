@@ -5,14 +5,20 @@ Przewidywany czas: 1 tydzień.
 Zadania:<br/>
 1. Stworzenie globalnego dokumentu w bazie.<br/>
 2. Stworzenie warstwy 'persistence' na serwerze.  <br/>
-3. Stworzenie serwisu po stronie serwera nasłuchującego na zmiany w dokumencie.<br/>
-4. Stworzenie połączenie do serwisu do rozprowadzania i przyjmowania zmian w dokumencie.<br/>
-5. Stworzenie okienka do wyświetlania dokumentu.<br/>
-6. Stworzenie testów do stworzonego kodu.<br/>
+3. Zintegrowanie serwera z klientem. <br/>
+4. Stworzenie serwisu po stronie serwera nasłuchującego na zmiany w dokumencie.<br/>
+5. Stworzenie połączenie do serwisu do rozprowadzania i przyjmowania zmian w dokumencie.<br/>
+6. Stworzenie okienka do wyświetlania dokumentu.<br/>
+7. Stworzenie testów do stworzonego kodu.<br/>
 
 ## II **Użytkownik może stworzyć nowy dokument definiując jego nazwę.**
 
 Przewidywany czas: 1 dzień.
+
+Zadania:<br/>
+1. Stworzenie opcji w GUI do tworzenia nowego dokumentu.<br/>
+2. Stworzenie serwisu umożliwiającego tworzenie nowego dokumentu.<br/>
+3. Stworzenie metody po stronie klienta wysyłającej żądanie o utworzenie nowego dokumentu.<br/>
 
 ## III **Użytkownik może zapisać dokument na serwerze.**
 
