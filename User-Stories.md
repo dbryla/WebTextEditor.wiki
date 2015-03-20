@@ -1,6 +1,14 @@
-## I **Użytkownik może wyświetlić dokument z jego zawartością.**
+## I **Użytkownik może wyświetlić i modyfikować dokument z jego zawartością.**
 
 Przewidywany czas: 1 tydzień.
+
+Zadania:<br/>
+1. Stworzenie globalnego dokumentu w bazie.<br/>
+2. Stworzenie warstwy 'persistence' na serwerze.  <br/>
+3. Stworzenie serwisu po stronie serwera nasłuchującego na zmiany w dokumencie.<br/>
+4. Stworzenie połączenie do serwisu do rozprowadzania i przyjmowania zmian w dokumencie.<br/>
+5. Stworzenie okienka do wyświetlania dokumentu.<br/>
+6. Stworzenie testów do stworzonego kodu.<br/>
 
 ## II **Użytkownik może stworzyć nowy dokument definiując jego nazwę.**
 
