@@ -13,20 +13,35 @@ Zadania:<br/>
 
 ## II **Użytkownik może stworzyć nowy dokument definiując jego nazwę.**
 
-Przewidywany czas: 1 dzień.
+Przewidywany czas: 2 dni.
 
 Zadania:<br/>
 1. Stworzenie opcji w GUI do tworzenia nowego dokumentu.<br/>
 2. Stworzenie serwisu umożliwiającego tworzenie nowego dokumentu.<br/>
 3. Stworzenie metody po stronie klienta wysyłającej żądanie o utworzenie nowego dokumentu.<br/>
+4. Stworzenie akcji przełączającej widok na nowy dokument.<br/>
+5. Stworzenie testów do stworzonego kodu.<br/>
 
-## III **Użytkownik może zapisać dokument na serwerze.**
+## III **Użytkownik może zapisać dokument na serwerze pod inną nazwą.**
 
-Przewidywany czas: 3 dni.
+Przewidywany czas: 1 dzień.
+
+Zadania:<br/>
+1. Stworzenie opcji w GUI do zapisania dokumentu.<br/>
+2. Stworzenie serwisu umożliwiającego zapisanie dokumentu.<br/>
+3. Stworzenie metody po stronie klienta wysyłającej żądanie o zapisanie dokumentu.<br/>
+4. Stworzenie testów do stworzonego kodu.<br/>
 
 ## IV **Użytkownik może wyświetlić listę swoich dokumentów.**
 
 Przewidywany czas 2 dni.
+
+Zadania:<br/>
+1. Stworzenie opcji w GUI do wyświetlenia dokumentów.<br/>
+2. Stworzenie elementu do wyświetlania listy dokumentów.<br/>
+3. Stworzenie serwisu zwracającego listę dokumentów.<br/>
+4. Stworzenie metody po stronie klienta wysyłającej żądanie o listę dokumentów.<br/>
+5. Stworzenie testów do stworzonego kodu.<br/>
 
 ## V **Użytkownik może wczytać dokument z serwera.**
 
