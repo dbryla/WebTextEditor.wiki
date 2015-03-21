@@ -11,28 +11,7 @@ Zadania:<br/>
 6. Stworzenie okienka do wyświetlania dokumentu.<br/>
 7. Stworzenie testów do stworzonego kodu.<br/>
 
-## II **Użytkownik może stworzyć nowy dokument definiując jego nazwę.**
-
-Przewidywany czas: 2 dni.
-
-Zadania:<br/>
-1. Stworzenie opcji w GUI do tworzenia nowego dokumentu.<br/>
-2. Stworzenie serwisu umożliwiającego tworzenie nowego dokumentu.<br/>
-3. Stworzenie metody po stronie klienta wysyłającej żądanie o utworzenie nowego dokumentu.<br/>
-4. Stworzenie akcji przełączającej widok na nowy dokument.<br/>
-5. Stworzenie testów do stworzonego kodu.<br/>
-
-## III **Użytkownik może zapisać dokument na serwerze pod inną nazwą.**
-
-Przewidywany czas: 1 dzień.
-
-Zadania:<br/>
-1. Stworzenie opcji w GUI do zapisania dokumentu.<br/>
-2. Stworzenie serwisu umożliwiającego zapisanie dokumentu.<br/>
-3. Stworzenie metody po stronie klienta wysyłającej żądanie o zapisanie dokumentu.<br/>
-4. Stworzenie testów do stworzonego kodu.<br/>
-
-## IV **Użytkownik może wyświetlić listę swoich dokumentów.**
+## II **Użytkownik może wyświetlić listę dokumentów.**
 
 Przewidywany czas 2 dni.
 
@@ -43,13 +22,43 @@ Zadania:<br/>
 4. Stworzenie metody po stronie klienta wysyłającej żądanie o listę dokumentów.<br/>
 5. Stworzenie testów do stworzonego kodu.<br/>
 
-## V **Użytkownik może wczytać dokument z serwera.**
+## III **Użytkownik może stworzyć nowy dokument definiując jego nazwę.**
 
 Przewidywany czas: 2 dni.
+
+Zadania:<br/>
+1. Stworzenie opcji w GUI do tworzenia nowego dokumentu.<br/>
+2. Stworzenie serwisu umożliwiającego tworzenie nowego dokumentu.<br/>
+3. Stworzenie metody po stronie klienta wysyłającej żądanie o utworzenie nowego dokumentu.<br/>
+4. Stworzenie akcji przełączającej widok na inny dokument.<br/>
+5. Stworzenie testów do stworzonego kodu.<br/>
+
+## IV **Użytkownik może zapisać dokument na serwerze pod inną nazwą.**
+
+Przewidywany czas: 1 dzień.
+
+Zadania:<br/>
+1. Stworzenie opcji w GUI do zapisania dokumentu.<br/>
+2. Stworzenie serwisu umożliwiającego zapisanie dokumentu.<br/>
+3. Stworzenie metody po stronie klienta wysyłającej żądanie o zapisanie dokumentu.<br/>
+4. Stworzenie testów do stworzonego kodu.<br/>
+
+## V **Użytkownik może wczytać dokument z serwera.**
+
+Przewidywany czas: 1 dzień.
+
+Zadania:<br/>
+1. Stworzenie opcji w GUI do wczytania dokumentu.<br/>
+2. Stworzenie serwisu umożliwiającego wczytanie dokumentu.<br/>
+3. Stworzenie metody po stronie klienta wysyłającej żądanie o wczytanie dokumentu.<br/>
+4. Stworzenie testów do stworzonego kodu.<br/>
 
 ## VI **Użytkownik może formatować dokument za pomocą widocznego narzędnika.**
 
 Przewidywany czas: 2 tygodnie.
+
+Zadania: <br/>
+TODO: po zakończeniu issue: Supported tags from ODF #6 
 
 ## VII **Użytkownik może zsynchronizować zmiany w dokumencie dokonane w trybie offline z serwerem.**
 
@@ -59,7 +68,7 @@ Przewidywany czas: 1 tydzień.
 
 Przewidywany czas: 2 dni.
 
-## IX **Użytkownik może logować się na swoje konto i tworzyć dokumenty przypisane do konta.**
+## IX **Użytkownik może logować się na swoje konto, tworzyć i oglądać dokumenty przypisane do konta.**
 
 Przewidywany czas: 1 tydzień.
 
