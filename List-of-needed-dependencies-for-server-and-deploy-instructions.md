@@ -1,0 +1,19 @@
+Lista potrzebnych zależności dla serwera:
+* Django (1.6.1)
+* django-jenkins (0.16.4)
+* django-socketio (0.3.8)
+* gevent (0.13.6)
+* gevent-socketio (0.2.1)
+* gevent-websocket (0.2.3)
+* greenlet (0.4.5)
+* mongoengine (0.8.7)
+
+Aby uruchomić bazę należy użyć polecenia: mongod.
+
+W przypadku wystąpienia poniższego błędu:
+> ERROR: dbpath (/data/db/) does not exist.
+
+należy uruchomić bazę opcją --dbpath, a jako argument podać ścieżkę, gdzie chcemy aby baza się zapisała.
+
+Aby uruchomić serwer należy wykonać poniższą komende:
+sudo python manage.py runserver_socketio
