@@ -57,3 +57,4 @@ Wykorzystanie biblioteki socket.io (po stronie serwera django-socketio) do komun
 
 Diagram architektury systemu:
 ![](http://student.agh.edu.pl/~jlasisz/architecture.jpg)
+![](http://student.agh.edu.pl/~jlasisz/architecture.jpg)
