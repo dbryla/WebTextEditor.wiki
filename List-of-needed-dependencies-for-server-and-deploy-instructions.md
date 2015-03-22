@@ -16,4 +16,4 @@ W przypadku wystąpienia poniższego błędu:
 należy uruchomić bazę opcją --dbpath, a jako argument podać ścieżkę, gdzie chcemy aby baza się zapisała.
 
 Aby uruchomić serwer należy wykonać poniższą komende:
-sudo python manage.py runserver_socketio
+> sudo python manage.py runserver_socketio
