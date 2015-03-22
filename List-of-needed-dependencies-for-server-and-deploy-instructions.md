@@ -8,12 +8,12 @@ Lista potrzebnych zależności dla serwera:
 * greenlet (0.4.5)
 * mongoengine (0.8.7)
 
-Aby uruchomić bazę należy użyć polecenia: mongod.
+Aby uruchomić bazę należy użyć polecenia: _mongod_.
 
 W przypadku wystąpienia poniższego błędu:
 > ERROR: dbpath (/data/db/) does not exist.
 
-należy uruchomić bazę opcją --dbpath, a jako argument podać ścieżkę, gdzie chcemy aby baza się zapisała.
+należy uruchomić bazę opcją _--dbpath_, a jako argument podać ścieżkę, gdzie chcemy aby baza się zapisała.
 
 Aby uruchomić serwer należy wykonać poniższą komende:
 > sudo python manage.py runserver_socketio
