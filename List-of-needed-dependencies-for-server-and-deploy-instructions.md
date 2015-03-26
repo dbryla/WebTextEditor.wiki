@@ -8,8 +8,11 @@ Lista potrzebnych zależności dla serwera:
 * greenlet (0.4.5)
 * mongoengine (0.8.7)
 
-Aby zainstalować zależności wystarczy użyć komendy:
-> pip install -r requirements.txt 
+Aby zainstalować zależności wystarczy zainstalować pipa i użyć komendy:
+> pip install -r requirements.txt
+
+W przypadku błędów z kompilacją gevent, należy ściągnąć odpowiednie pliki nagłówkowe dla systemu operacyjnego do Pythona, np dla Ubuntu: 
+> sudo apt-get install python-all-dev
 
 Potrzebny jest pakiet npm do zaciągania zależności. W tym celu uruchamiamy npm install -g bower (instaluje bower globalnie - odpowiednik mavena) i bower install. Konfiguracje zależności dla npm i bowera są odpowiednio w plikach package.json i bower.json.
 
