@@ -17,13 +17,21 @@ Model przesyłanych danych(pseudo-json):
 Zmiana w dokumencie:
 
 `{`
+
     `id: 204 // id dokumentu`
+
     `action: "msg"`
+
     `op: { // struktura określająca operacje`
+
         `type: ‘i’ // insert (i), remove (r) `
+
         `pos: 42 // pozycja w pliku`
+
         `text: ‘f’ // tekst do w wstawienia`
+
     `}`
+
 `}`
 
 W przypadku wstawienia/usunięcia większej ilości tekstu za pomoca jednej operacji (wklejenie tekstu, obrazka, usunięcie zaznaczonego tekstu) w polu text zostanie wstawione wiecej danych.
@@ -31,9 +39,13 @@ W przypadku wstawienia/usunięcia większej ilości tekstu za pomoca jednej oper
 Pobranie dokumentu:
 
 `{`
+
     `id: 204 // id dokumentu`
+
     `action: "doc"` // oznacza pobranie calego dokumentu
+
     `text: "Ala ma kota..."`
+
 `}`
 
 Dane będą trzymane w bazie MongoDB, gdyż jest do niej dużo wsparcia.
