@@ -14,25 +14,40 @@ Zakres funkcjonalności:
 
 Model przesyłanych danych(pseudo-json):
 
-{
+Zmiana w dokumencie:
 
-    id: 204 // nadawane użytkownikowi w momencie zalogowania/odwiedzenia edytora
+`{`
 
-    op: { // struktura określająca operacje
+    `id: 204 // id dokumentu`
 
-        type: ‘i’ // insert (i), remove (r) 
+    `action: "msg"`
 
-        pos: 42 // pozycja w pliku
+    `op: { // struktura określająca operacje`
 
-        text: ‘f’ // tekst do w wstawienia
+        `type: ‘i’ // insert (i), remove (r) `
 
-    }
+        `pos: 42 // pozycja w pliku`
 
-    (dodatkowe pole jesli połączenie będzie wymagać (np. session id, czy client id)
+        `text: ‘f’ // tekst do w wstawienia`
 
-}
+    `}`
+
+`}`
 
 W przypadku wstawienia/usunięcia większej ilości tekstu za pomoca jednej operacji (wklejenie tekstu, obrazka, usunięcie zaznaczonego tekstu) w polu text zostanie wstawione wiecej danych.
+
+Pobranie dokumentu:
+
+`{`
+
+    `id: 204 // id dokumentu`
+
+    `action: "doc"` // oznacza pobranie calego dokumentu
+
+    `text: "Ala ma kota..."`
+
+`}`
+
 Dane będą trzymane w bazie MongoDB, gdyż jest do niej dużo wsparcia.
 
 Każdy dokument będzie zawierał następujące atrybuty(pseudo-json):
