@@ -1,4 +1,8 @@
 ## I **Użytkownik może wyświetlić i modyfikować dokument z jego zawartością.**
+Use case:<br/>
+1. Użytkownik otwiera stronę z edytorem. <br/>
+2. System wyświetla dokument.<br/>
+3. Użytkownik dokonuje edycji dokumentu.<br/>
 
 Przewidywany czas: 1 tydzień.
 
