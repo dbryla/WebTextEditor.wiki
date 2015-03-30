@@ -1,3 +1,21 @@
+### Historyjki użytkownika
+1. Jako użytkownik chcę wyświetlić dokument w celu jego modyfikacji.
+2. Jako użytkownik chcę wyświetlić listę swoich dokumentów naciskając przycisk w celu wybrania jednego do edytowania/usunięcia.
+3. Jako użytkownik chcę utworzyć nowy dokument naciskając przycisk w celu zapisania go i możliwości późniejszego edytowania.
+4. Jako użytkownik chcę zapisać dokument pod inną nazwą w celu utworzenia jego kopii.
+5. Jako użytkownik chcę wczytać wybrany dokument z listy(2.) aby go edytować.
+6. Jako użytkownik chcę formatować zaznaczony tekst aby sformatować dokument.
+7. Jako użytkownik chcę pracować w trybie offline aby móc edytować dokument bez dostępu do Internetu i móc zapisać zmiany w systemie po przejściu w tryb online.
+8. Jako użytkownik chcę założyć konto aby tworzyć własne dokumenty.
+9. Jako użytkownik chcę się zalogować aby mieć dostęp do własnych dokumentów.
+10. Jako użytkownik chcę wyświetlić link do formularza aby móc zaprosić innych użytkowników do jego edycji.
+11. Jako użytkownik chcę wybrać miejsce w dokumencie i przejrzeć w osobnym okienku dysk aby dodać obrazek.
+12. Jako użytkownik chcę wybrać miejsce na dysku aby zapisać dokument na dysku.
+13. Jako użytkownik chcę wybrać dokument znajdujący się na dysku aby otworzyć go w systemie.
+14. Jako użytkownik chcę wybrać dokument znajdujący się w chmurze google aby zaimportować go do systemu.
+15. Jako użytkownik chcę wybrać miejsce w chmurze google aby zapisać mój dokument w chmurze.
+
+### Przypadki użycia
 ## I **Użytkownik może wyświetlić i modyfikować dokument z jego zawartością.**
 Use case:<br/>
 1. Użytkownik otwiera stronę z edytorem. <br/>
