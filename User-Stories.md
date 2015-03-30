@@ -93,9 +93,9 @@ Use case:<br/>
 1. Użytkownik otwiera dokument.<br/>
 2. Użytkownik dokonuje zmian w dokumencie bez podłączenia do Internetu.<br/>
 3. Użytkownik zostaje podłączony do Internetu.<br/>
-4. System wyświetla informację, że użytkownik pracował w trybie offline i daje możliwość użytkownikowi zapisania swoich zmian przed otwarciem dokumentu z servera.<br/>
-5a. Użytkownik zatwierdza synchronizację.<br/>
-6a. System zapisuje zmiany użytkownika, chyba, że w międzyczasie ktoś inny modyfikował ten sam dokument.<br/>
+4. System wyświetla informację, że użytkownik pracował w trybie offline i daje możliwość użytkownikowi zapisania swoich zmian przed otwarciem dokumentu z serwera.<br/>
+5a. Użytkownik nadaje dokumentowi nazwę i zatwierdza synchronizację.<br/>
+6a. System zapisuje zmiany użytkownika pod zadaną nazwą.<br/>
 7a. System wyświetla użytkownikowi dokument z serwera.<br/>
 5b. Użytkownik anuluje synchronizację.<br/>
 6b. System wyświetla użytkownikowi dokument z serwera.<br/>
