@@ -89,18 +89,44 @@ Zadania: <br/>
 TODO: po zakończeniu issue: Supported tags from ODF #6 
 
 ## VII **Użytkownik może zsynchronizować zmiany w dokumencie dokonane w trybie offline z serwerem.**
+Use case:<br/>
+1. Użytkownik otwiera dokument.<br/>
+2. Użytkownik dokonuje zmian w dokumencie bez podłączenia do Internetu.<br/>
+3. Użytkownik zostaje podłączony do Internetu.<br/>
+4. System wyświetla informację, że użytkownik pracował w trybie offline i daje możliwość użytkownikowi zapisania swoich zmian przed otwarciem dokumentu z servera.<br/>
+5a. Użytkownik zatwierdza synchronizację.<br/>
+6a. System zapisuje zmiany użytkownika, chyba, że w międzyczasie ktoś inny modyfikował ten sam dokument.<br/>
+7a. System wyświetla użytkownikowi dokument z serwera.<br/>
+5b. Użytkownik anuluje synchronizację.<br/>
+6b. System wyświetla użytkownikowi dokument z serwera.<br/>
 
 Przewidywany czas: 1 tydzień.
 
 ## VIII **Użytkownik może założyć konto.**
+Use case:<br/>
+1. Użytkownik otwiera stronę startową. <br/>
+2. Użytkownik naciska przycisk rejestracji nowego konta. <br/>
+3. System wyświetla użytkownikowi formularz z polami do rejestracji w tym login i hasło.<br/>
+4. Użytkownik wypełnia wymagane pola i zatwierdza rejestrację przyciskiem.<br/>
+5a. System tworzy nowe konto z podanymi przez użytkownika danymi.<br/>
+5b. System wyświetla użytkownikowi informację że konto o podanym loginie już istnieje.<br/>
 
 Przewidywany czas: 2 dni.
 
 ## IX **Użytkownik może logować się na swoje konto, tworzyć i oglądać dokumenty przypisane do konta.**
+Use case:<br/>
+1. Użytkownik otwiera stronę startową. <br/>
+2. Użytkownik naciska przycisk logowania, wypełnia wymagane pola i zatwierdza logowanie przyciskiem. <br/>
+3. System uwierzytelnia użytkownika.<br/>
+3a. System wyświetla użytkownikowi informację o błędzie wynikającym z nieprawidłowych danych logowania.<br/>
+4. System wyświetla użytkownikowi stronę z przyciskami do tworzenia nowych dokumentów i przeglądania listy istniejących.<br/>
 
 Przewidywany czas: 1 tydzień.
 
 ## X **Użytkownik może wysyłać zaproszenie do edycji dokumentu.**
+Use case:<br/>
+1. Użytkownik otwiera dokument. <br/>
+2. Użytkownik naciska przycisk udostępnienia dokumentu innemu użytkownikowi, wypełnia pole z loginem i zatwierdza udostępnianie przyciskiem. <br/>
 
 Przewidywany czas: 2 dni.
 
