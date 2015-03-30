@@ -126,7 +126,8 @@ Przewidywany czas: 1 tydzień.
 ## X **Użytkownik może wysyłać zaproszenie do edycji dokumentu.**
 Use case:<br/>
 1. Użytkownik otwiera dokument. <br/>
-2. Użytkownik naciska przycisk udostępnienia dokumentu innemu użytkownikowi, wypełnia pole z loginem i zatwierdza udostępnianie przyciskiem. <br/>
+2. Użytkownik naciska przycisk udostępnienia dokumentu innemu użytkownikowi. <br/>
+3. System wyświetla użytkownikowi okienko z linkiem do dokumentu, dzięki któremu inni użytkownicy mogą otworzyć ten dokument.<br/>
 
 Przewidywany czas: 2 dni.
 
