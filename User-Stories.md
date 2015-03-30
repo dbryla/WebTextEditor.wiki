@@ -16,6 +16,10 @@ Zadania:<br/>
 7. Stworzenie testów do stworzonego kodu.<br/>
 
 ## II **Użytkownik może wyświetlić listę dokumentów.**
+Use case:<br/>
+1. Użytkownik otwiera stronę z edytorem. <br/>
+2. Użytkownik naciska przycisk wyświetlenia listy jego dokumentów. <br/>
+3. System wyświetla listę dokumentów użytkownika.<br/>
 
 Przewidywany czas 2 dni.
 
@@ -27,6 +31,11 @@ Zadania:<br/>
 5. Stworzenie testów do stworzonego kodu.<br/>
 
 ## III **Użytkownik może stworzyć nowy dokument definiując jego nazwę.**
+Use case:<br/>
+1. Użytkownik otwiera stronę z edytorem. <br/>
+2. Użytkownik naciska przycisk dodania nowego dokumentu.<br/>
+3. Użytkownik wpisuje nazwę nowego dokumentu.<br/>
+4. System tworzy i wyświetla pusty dokument użytkownikowi.<br/>
 
 Przewidywany czas: 2 dni.
 
@@ -38,6 +47,11 @@ Zadania:<br/>
 5. Stworzenie testów do stworzonego kodu.<br/>
 
 ## IV **Użytkownik może zapisać dokument na serwerze pod inną nazwą.**
+Use case:<br/>
+1. Użytkownik otwiera dokument. <br/>
+2. Użytkownik naciska przycisk zapisania kopii dokumentu.<br/>
+3. Użytkownik wpisuje nową nazwę dla kopii swojego dokumentu.<br/>
+4. System tworzy i wyświetla użytkownikowi kopię dokumentu z nową nazwą.<br/>
 
 Przewidywany czas: 1 dzień.
 
@@ -48,6 +62,10 @@ Zadania:<br/>
 4. Stworzenie testów do stworzonego kodu.<br/>
 
 ## V **Użytkownik może wczytać dokument z serwera.**
+Use case:<br/>
+1. Użytkownik wyświetla listę swoich dokumentów. <br/>
+2. Użytkownik wybiera jeden dokument z listy do wczytania.<br/>
+3. System wyświetla dokument wybrany przez użytkownika.<br/>
 
 Przewidywany czas: 1 dzień.
 
@@ -58,6 +76,12 @@ Zadania:<br/>
 4. Stworzenie testów do stworzonego kodu.<br/>
 
 ## VI **Użytkownik może formatować dokument za pomocą widocznego narzędnika.**
+Use case:<br/>
+1. Użytkownik otwiera dokument. <br/>
+2. System wyświetla użytkownikowi narzędnik z przyciskami do formatowania.<br/>
+3. Użytkownik zaznacza tekst, który ma być sformatowany.<br/>
+4. Użytkownik naciska przycisk odpowiedzialny za formatowanie tekstu.<br/>
+5. System wyświetla użytkownikowi dokument odpowiednio sformatowany.<br/>
 
 Przewidywany czas: 2 tygodnie.
 
