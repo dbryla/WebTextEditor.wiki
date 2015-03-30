@@ -131,25 +131,68 @@ Use case:<br/>
 Przewidywany czas: 2 dni.
 
 ## XI **Użytkownik może wstawiać obrazki do dokumentu.**
+Use case:<br/>
+1. Użytkownik otwiera dokument. <br/>
+2. Użytkownik wybiera myszką miejsce w którym chce wstawić obrazek.<br/>
+3. Użytkownik naciska przycisk dodania obrazka do dokumentu.<br/>
+4. System wyświetla użytkownikowi okienko z wyborem obrazka z dysku.<br/>
+5. Użytkownik przechodzi do katalogu w którym znajduje się obrazek, wybiera obrazek i zatwierdza jego wstawienie.<br/>
+6a. System wstawia wybrany obrazek w wybrane miejsce dokumentu.<br/>
+6b. System wyświetla informację, że wybrany plik ma zły format.<br/>
 
 Przewidywany czas: 3 dni.
 
 ## XII **Użytkownik może zaimportować dokument popularnego rozszerzenia z dysku.**
+Use case:<br/>
+1. Użytkownik loguje się do aplikacji. <br/>
+2. Użytkownik naciska przycisk importu dokumentu z dysku.<br/>
+3. System wyświetla użytkownikowi okienko z wyborem dokumentu z dysku.<br/>
+4. Użytkownik przechodzi do katalogu w którym znajduje się dokument, wybiera dokument i zatwierdza jego import.<br/>
+5a. System wyświetla użytkownikowy wybrany dokument i zapisuje go.<br/>
+5b. System wyświetla informację, że wybrany plik ma zły format lub informację, że nie udało się zaimportować pliku.<br/>
 
 Przewidywany czas: 3 dni.
 
 ## XIII **Użytkownik może wyeksportować dokument do popularnego rozszerzenia na dysk.**
+Use case:<br/>
+1. Użytkownik otwiera dokument. <br/>
+2. Użytkownik naciska przycisk exportu dokumentu na dysk.<br/>
+3. System wyświetla użytkownikowi okienko z wyborem miejsca na dysku do zapisu dokumentu.<br/>
+4. Użytkownik przechodzi do katalogu w którym chce zapisać dokument, nazywa go, wybiera rozszerzenie i zatwierdza jego export.<br/>
+5a. System zapisuje dokument na dysku i wyświetla informację o powodzeniu akcji.<br/>
+5b. System wyświetla informację, że nie udało się wyeksportować pliku.<br/>
 
 Przewidywany czas: 3 dni.
 
 ## XIV **Użytkownik może przeglądać google drive w celu znalezienia dokumentów w chmurze.**
+Use case:<br/>
+1. Użytkownik loguje się do systemu. <br/>
+2. Użytkownik naciska przycisk przeszukiwania chmury.<br/>
+3. System wyświetla użytkownikowi formularz logowania do chmury.<br/>
+4. Użytkownik wypełnia dane logowania i zatwierdza przyciskiem.<br/>
+5. System dokonuje autentykacji użytkownika w chmurze.<br/>
+6a. System wyświetla użytkownikowi informację, że podano nieprawidłowe dane logowania.<br/>
+6b. System wyświetla użytkownikowi okienko z listą plików i katalogów w chmurze z możliwością przechodzenia po drzewie katalogów.<br/>
 
 Przewidywany czas: 4 dni.
 
 ## XV **Użytkownik może otwierać dokumenty z dysku google.**
+Use case:<br/>
+1. Użytkownik loguje się do swojej chmury.<br/>
+2. Użytkownik wybiera dokument który ma być wczytany z chmury i zatwierdza przyciskiem.<br/>
+3a. System wyświetla informację, że nie udało się zaimportować pliku z chmury.<br/>
+3b. System wczytuje plik z chmury, wyświetla go użytkownikowi i zapisuje.<br/>
 
 Przewidywany czas: 1 tydzień.
 
 ## XVI **Użytkownik może zapisywać dokumenty na dysk google.**
+Use case:<br/>
+1. Użytkownik otwiera dokument.<br/>
+2. Użytkownik dokonuje zmian w dokumencie.<br/>
+3. Użytkownik naciska przycisk zapisania dokumentu w chmurze.<br/>
+4. System wyświetla użytkownikowi okienko z wyborem katalogu w chmurze i polem na nazwę dokumentu.<br/>
+5. Użytkownik wybiera katalog, nazywa dokument i zatwierdza zapis przyciskiem.<br/>
+6a. System zapisuje plik w chmurze i wyświetla komunikat o powodzeniu akcji.<br/>
+6b. System wyświetla komunikat, że zapis dokumentu w chmurze nie powiódł się.<br/>
 
 Przewidywany czas: 3 dni.
