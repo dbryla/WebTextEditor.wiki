@@ -145,11 +145,11 @@ Przewidywany czas: 3 dni.
 
 ## XII **Użytkownik może zaimportować dokument popularnego rozszerzenia z dysku.**
 Use case:<br/>
-1. Użytkownik loguje się do aplikacji. <br/>
+1. Użytkownik otwiera stronę startową. <br/>
 2. Użytkownik naciska przycisk importu dokumentu z dysku.<br/>
 3. System wyświetla użytkownikowi okienko z wyborem dokumentu z dysku.<br/>
 4. Użytkownik przechodzi do katalogu w którym znajduje się dokument, wybiera dokument i zatwierdza jego import.<br/>
-5a. System wyświetla użytkownikowy wybrany dokument i zapisuje go.<br/>
+5a. System wyświetla użytkownikowi wybrany dokument i zapisuje go.<br/>
 5b. System wyświetla informację, że wybrany plik ma zły format lub informację, że nie udało się zaimportować pliku.<br/>
 
 Przewidywany czas: 3 dni.
@@ -167,7 +167,7 @@ Przewidywany czas: 3 dni.
 
 ## XIV **Użytkownik może przeglądać google drive w celu znalezienia dokumentów w chmurze.**
 Use case:<br/>
-1. Użytkownik loguje się do systemu. <br/>
+1. Użytkownik otwiera stronę startową. <br/>
 2. Użytkownik naciska przycisk przeszukiwania chmury.<br/>
 3. System wyświetla użytkownikowi formularz logowania do chmury.<br/>
 4. Użytkownik wypełnia dane logowania i zatwierdza przyciskiem.<br/>
