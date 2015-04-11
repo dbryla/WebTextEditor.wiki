@@ -15,7 +15,7 @@ Download entire document content after load file(subscribe to proper channel) re
     {
         id: 204551347a1489f70f38ddb5 // document id in hex
         action: "doc"
-        text: "\<p\>Ala ma kota...\</p\>"
+        text: "<p>Ala ma kota...</p>"
     }
 
 Download list of documents by message structure with action **list**: 
@@ -39,5 +39,5 @@ Document representation in mongo database:
     {
          _id: ObjectId("551347a1489f70f38ddb5126") // document id
          last_change: ISODate("2015-04-11T13:08:25.222Z")
-         text: "\<p\>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non justo tellus.\</p\>"
+         text: "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non justo tellus.</p>"
     }
