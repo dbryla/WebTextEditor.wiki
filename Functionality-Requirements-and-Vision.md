@@ -71,4 +71,4 @@ Dodatkowo będzie odpowiednio struktura w bazie definiująca użytkownika.
 Wykorzystanie biblioteki socket.io (po stronie serwera django-socketio) do komunikacji poprzez WebSocket.
 
 Diagram architektury systemu:
-![](http://student.agh.edu.pl/~jlasisz/architecture_diag.jpg)
+![](http://student.agh.edu.pl/~jlasisz/arch_diag_cloud.jpg)
