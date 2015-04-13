@@ -104,6 +104,7 @@ Przewidywany czas: 1 tydzień.
 Zadania: <br/>
 1. Dodanie opcji do GUI z możliwością formatowania tekstu. <br/>
 2. Dodanie akcji odpowiednio pod każdy przycisk. <br/>
+3. Stworzenie testów do stworzonego kodu.<br/>
 
 ## VII **Użytkownik może zsynchronizować zmiany w dokumencie dokonane w trybie offline z serwerem.**
 Use case:<br/>
