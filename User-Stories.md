@@ -61,7 +61,7 @@ Zadania:<br/>
 1. Stworzenie opcji w GUI do tworzenia nowego dokumentu.<br/>
 2. Stworzenie serwisu umożliwiającego tworzenie nowego dokumentu.<br/>
 3. Stworzenie metody po stronie klienta wysyłającej żądanie o utworzenie nowego dokumentu.<br/>
-4. Stworzenie akcji przełączającej widok na inny dokument.<br/>
+4. Stworzenie akcji przełączającej widok na inny dokument oraz subskrybującej na nowym kanale.<br/>
 5. Stworzenie testów do stworzonego kodu.<br/>
 
 ## IV **Użytkownik może zapisać dokument na serwerze pod inną nazwą.**
@@ -76,7 +76,7 @@ Przewidywany czas: 1 dzień.
 Zadania:<br/>
 1. Stworzenie opcji w GUI do zapisania dokumentu.<br/>
 2. Stworzenie serwisu umożliwiającego zapisanie dokumentu.<br/>
-3. Stworzenie metody po stronie klienta wysyłającej żądanie o zapisanie dokumentu.<br/>
+3. Stworzenie metody po stronie klienta wysyłającej żądanie o zapisanie dokumentu i zmieniającej wartość elementu z tytułem dokumentu.<br/>
 4. Stworzenie testów do stworzonego kodu.<br/>
 
 ## V **Użytkownik może wczytać dokument z serwera.**
@@ -88,10 +88,8 @@ Use case:<br/>
 Przewidywany czas: 1 dzień.
 
 Zadania:<br/>
-1. Stworzenie opcji w GUI do wczytania dokumentu.<br/>
-2. Stworzenie serwisu umożliwiającego wczytanie dokumentu.<br/>
-3. Stworzenie metody po stronie klienta wysyłającej żądanie o wczytanie dokumentu.<br/>
-4. Stworzenie testów do stworzonego kodu.<br/>
+1. Stworzenie akcji w elemencie z listą dokumentów(stworzonym w story II) do wczytania dokumentu i wykorzystanie akcji ze story III do przełączenia dokumentów.<br/>
+2. Stworzenie testów do stworzonego kodu.<br/>
 
 ## VI **Użytkownik może formatować dokument za pomocą widocznego narzędnika.**
 Use case:<br/>
@@ -101,10 +99,11 @@ Use case:<br/>
 4. Użytkownik naciska przycisk odpowiedzialny za formatowanie tekstu.<br/>
 5. System wyświetla użytkownikowi dokument odpowiednio sformatowany.<br/>
 
-Przewidywany czas: 2 tygodnie.
+Przewidywany czas: 1 tydzień.
 
 Zadania: <br/>
-TODO: po zakończeniu issue: Supported tags from ODF #6 
+1. Dodanie opcji do GUI z możliwością formatowania tekstu. <br/>
+2. Dodanie akcji odpowiednio pod każdy przycisk. <br/>
 
 ## VII **Użytkownik może zsynchronizować zmiany w dokumencie dokonane w trybie offline z serwerem.**
 Use case:<br/>
@@ -129,7 +128,7 @@ Use case:<br/>
 5a. System tworzy nowe konto z podanymi przez użytkownika danymi.<br/>
 5b. System wyświetla użytkownikowi informację że konto o podanym loginie już istnieje.<br/>
 
-Przewidywany czas: 2 dni.
+Przewidywany czas: 1 tydzień.
 
 ## IX **Użytkownik może logować się na swoje konto, tworzyć i oglądać dokumenty przypisane do konta.**
 Use case:<br/>
