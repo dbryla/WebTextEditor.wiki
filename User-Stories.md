@@ -88,7 +88,7 @@ Use case:<br/>
 Przewidywany czas: 1 dzień.
 
 Zadania:<br/>
-1. Stworzenie akcji w elemencie z listą dokumentów(stworzonym w story II) do wczytania dokumentu i wykorzystanie akcji ze story III do przełączenia dokumentów.<br/>
+1. Podpięcie akcji pod listę do wczytania dokumentu.<br/>
 2. Stworzenie testów do stworzonego kodu.<br/>
 
 ## VI **Użytkownik może formatować dokument za pomocą widocznego narzędnika.**
