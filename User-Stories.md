@@ -131,6 +131,13 @@ Use case:<br/>
 
 Przewidywany czas: 1 tydzień.
 
+Zadania: <br/>
+1. Stworzenie opcji w GUI do tworzenia konta. <br/>
+2. Stworzenie serwisu do tworzenia kontu. <br/>
+3. Stworzenie systemu autentykacji.  <br/>
+4. Stworzenie metody po stronie klienta wysyłającej żądania do tworzenia klienta. <br/>
+5. Przetestowanie stworzonego kodu. <br/>
+
 ## IX **Użytkownik może logować się na swoje konto, tworzyć i oglądać dokumenty przypisane do konta.**
 Use case:<br/>
 1. Użytkownik otwiera stronę startową. <br/>
@@ -194,6 +201,11 @@ Use case:<br/>
 6b. System wyświetla użytkownikowi okienko z listą plików i katalogów w chmurze z możliwością przechodzenia po drzewie katalogów.<br/>
 
 Przewidywany czas: 4 dni.
+
+Zadania:<br>
+1. Stworzenie opcji w GUI do wyświetlenia dokumentu.<br>
+2. Stworzenie systemu odpowiedzialnego za autentykację z GoogleAPI i pobranie potrzebnych danych.<br>
+3. Przetestowanie stworzonego kodu.<br>
 
 ## XV **Użytkownik może otwierać dokumenty z dysku google.**
 Use case:<br/>
