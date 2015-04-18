@@ -41,3 +41,34 @@ Document representation in mongo database:
          last_change: ISODate("2015-04-11T13:08:25.222Z")
          text: "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non justo tellus.</p>"
     }
+
+Saving document operation is supported by message structure with action **save**:
+
+    {
+        action: "save"
+        name: "Doc1"
+        text: "<p>Ala ma kota...</p>"
+    }
+
+After successful document save, server will return message with action **save**:
+
+    {
+        action: "save"
+        name: "Doc1"
+        id: 204551347a1489f70f38ddb5 // document id in hex
+    }
+
+Creation of new document is supported by message structure with action **new**:
+
+    {
+        action: "new"
+        name: "Doc1"
+    }
+
+After successful document creation, server will return message with action **new**:
+
+    {
+        action: "new"
+        name: "Doc1"
+        id: 204551347a1489f70f38ddb5 // document id in hex
+    }
