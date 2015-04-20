@@ -42,7 +42,7 @@ Document representation in mongo database:
          text: "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non justo tellus.</p>"
     }
 
-Saving document operation is supported by message structure with action **save**:
+Saving document and creating new document operation is supported by message structure with action **save**, for creation of new documents, it doesn't needed to pass *text* value:
 
     {
         action: "save"
@@ -50,25 +50,10 @@ Saving document operation is supported by message structure with action **save**
         text: "<p>Ala ma kota...</p>"
     }
 
-After successful document save, server will return message with action **save**:
+After successful document save or creation, server will return message with action **save**:
 
     {
         action: "save"
-        name: "Doc1"
-        id: 204551347a1489f70f38ddb5 // document id in hex
-    }
-
-Creation of new document is supported by message structure with action **new**:
-
-    {
-        action: "new"
-        name: "Doc1"
-    }
-
-After successful document creation, server will return message with action **new**:
-
-    {
-        action: "new"
         name: "Doc1"
         id: 204551347a1489f70f38ddb5 // document id in hex
     }
