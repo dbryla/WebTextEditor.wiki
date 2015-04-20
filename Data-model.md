@@ -42,7 +42,7 @@ Document representation in mongo database:
          text: "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non justo tellus.</p>"
     }
 
-Saving document and creating new document operation is supported by message structure with action **save**, for creation of new documents, it doesn't require to pass *text* value:
+Saving document and creating new document operation is supported by message structure with action **save**, for creation of new documents, it's needed to pass "\<p>\<br>\</p>" for *text* value instead of document content:
 
     {
         action: "save"
