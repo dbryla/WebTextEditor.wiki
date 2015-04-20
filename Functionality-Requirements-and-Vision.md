@@ -75,4 +75,4 @@ Diagram architektury systemu:
 
 Klient (javascript, po stronie przeglądarki z użyciem AngularJS, JQuery) oraz serwer (django) komunikują się przy pomocy WebSocketów (biblioteka socket.io po stronie klienckiej, django_socketio po stronie serwera). Dla każdego nowego klienta, który uruchomi aplikację jest tworzony socket przez który komunikuje się z serwerem. Serwer przechowuje dane w bazie dokumentowej (mongoDB) z użyciem biblioteki mongoengine.django.
 W ramach pracy w trybie offline zmiany użytkownika na dokumentach będą zapisywane lokalnie i synchronizowane z serwerem w momencie uzyskania połączenia.
-Dodatkowo serwer komunikuje się z chmurą Google Drive poprzez API, dzięki czemu klient może korzystać z możliwości pracy z chmurą (wszystkie żądania od klienta do chmury przechodzą przez serwer)
+Dodatkowo klient komunikuje się z chmurą Google Drive poprzez API (żądania do chmury nie przechodzą przez serwer), dzięki czemu może korzystać z możliwości pracy z chmurą, w tym eksport i import dokumentów
