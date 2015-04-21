@@ -148,6 +148,11 @@ Use case:<br/>
 
 Przewidywany czas: 1 tydzień.
 
+Zadania: <br/>
+1. Stworzenie panelu do logowania zapewniającego autentykacje z systemem. <br/>
+2. Zedytowanie model dokumentu i akcji dla listy dla prywatnych dokumentów. <br/>
+3. Przetestowanie stworzonego kodu. <br/>
+
 ## X **Użytkownik może wysyłać zaproszenie do edycji dokumentu.**
 Use case:<br/>
 1. Użytkownik otwiera dokument. <br/>
@@ -167,6 +172,12 @@ Use case:<br/>
 6b. System wyświetla informację, że wybrany plik ma zły format.<br/>
 
 Przewidywany czas: 3 dni.
+
+Zadania: <br>
+1. Stworzenie panelu do wybrania obrazka. <br>
+2. Stworzenie metody wstawiającej obrazek do edytora. <br>
+3. Stworzenie serwisu przechowywującego obrazek w aplikacji. <br>
+4. Przetestowanie stworzonego kodu. <br>
 
 ## XII **Użytkownik może zaimportować dokument popularnego rozszerzenia z dysku.**
 Use case:<br/>
@@ -216,6 +227,10 @@ Use case:<br/>
 
 Przewidywany czas: 1 tydzień.
 
+Zadania:<br>
+1. Stworzenie metody podmieniającej zawartość dokumentu na dokument chmury.<br>
+2. Przetestowanie stworzonego kodu.<br>
+
 ## XVI **Użytkownik może zapisywać dokumenty na dysk google.**
 Use case:<br/>
 1. Użytkownik otwiera dokument.<br/>
@@ -227,3 +242,8 @@ Use case:<br/>
 6b. System wyświetla komunikat, że zapis dokumentu w chmurze nie powiódł się.<br/>
 
 Przewidywany czas: 3 dni.
+
+Zadania:<br>
+1. Stworzenie opcji w GUI do zapisania dokumentu.<br>
+2. Stworzenie metody wysyłającej zawartość dokumentu do chmury.<br>
+3. Przetestowanie stworzonego kodu.<br>
