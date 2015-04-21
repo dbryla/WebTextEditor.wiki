@@ -1,12 +1,11 @@
 Zakres funkcjonalności:
 - wyswietlanie dokumentów
 - tworzenie nowych dokumentów
-- import/export z znanych rozszerzeń
+- import/export do jednego formatu
 - zapisywanie/wczytywanie dokumentów z bazy
 - obsługa kont
 - prosty toolkit 
 - zaproszenia do edycji
-- wyszukiwanie tekstu
 - formatowanie tekstu 
 - wstawianie obrazków
 - tryb offline
