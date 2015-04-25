@@ -57,3 +57,19 @@ After successful document save or creation, server will return message with acti
         name: "Doc1"
         id: 204551347a1489f70f38ddb5 // document id in hex
     }
+
+Application allows user creation by message with action **reg**:
+
+    {
+        action: "reg"
+        name: "SilentReader"
+        pass: "f1k02f1n9f120nf921" // encrypted password
+    }
+
+
+Server returns message with result of that operation with action **reg**:
+
+    {
+        action: "reg"
+        fail: "true" // in case when user exists, true value for fail is returned
+    }
