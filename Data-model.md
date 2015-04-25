@@ -40,6 +40,7 @@ Document representation in mongo database:
          _id: ObjectId("551347a1489f70f38ddb5126") // document id
          last_change: ISODate("2015-04-11T13:08:25.222Z")
          text: "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras non justo tellus.</p>"
+         priv: true // true or false
     }
 
 Saving document and creating new document operation is supported by message structure with action **save**, for creation of new documents, it's needed to pass "\<p>\<br>\</p>" for *text* value instead of document content:
@@ -48,6 +49,7 @@ Saving document and creating new document operation is supported by message stru
         action: "save"
         name: "Doc1"
         text: "<p>Ala ma kota...</p>"
+        priv: false
     }
 
 After successful document save or creation, server will return message with action **save**:
