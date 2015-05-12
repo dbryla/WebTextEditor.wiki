@@ -5,7 +5,6 @@ Zakres funkcjonalności:
 - zapisywanie/wczytywanie dokumentów z bazy
 - obsługa kont
 - prosty toolkit 
-- zaproszenia do edycji
 - formatowanie tekstu
   * pogrubienie, italiki, podkreślenie
   * wyrównanie tekstu
