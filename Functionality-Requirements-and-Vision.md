@@ -6,7 +6,11 @@ Zakres funkcjonalności:
 - obsługa kont
 - prosty toolkit 
 - zaproszenia do edycji
-- formatowanie tekstu 
+- formatowanie tekstu
+  * pogrubienie, italiki, podkreślenie
+  * wyrównanie tekstu
+  * lista, wypunktowanie
+  * zmiana rozmiaru czcionki 
 - wstawianie obrazków
 - tryb offline
 - integracja z googledocs
