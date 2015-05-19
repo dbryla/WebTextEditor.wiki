@@ -153,14 +153,6 @@ Zadania: <br/>
 2. Zedytowanie model dokumentu i akcji dla listy dla prywatnych dokumentów. <br/>
 3. Przetestowanie stworzonego kodu. <br/>
 
-## X **Użytkownik może wysyłać zaproszenie do edycji dokumentu.**
-Use case:<br/>
-1. Użytkownik otwiera dokument. <br/>
-2. Użytkownik naciska przycisk udostępnienia dokumentu innemu użytkownikowi. <br/>
-3. System wyświetla użytkownikowi okienko z linkiem do dokumentu, dzięki któremu inni użytkownicy mogą otworzyć ten dokument.<br/>
-
-Przewidywany czas: 2 dni.
-
 ## XI **Użytkownik może wstawiać obrazki do dokumentu.**
 Use case:<br/>
 1. Użytkownik otwiera dokument. <br/>
