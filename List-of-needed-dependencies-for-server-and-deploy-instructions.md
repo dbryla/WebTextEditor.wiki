@@ -23,6 +23,7 @@ W przypadku błędów z kompilacją gevent, należy ściągnąć odpowiednie pli
 
 Dla poprawnego działania convertera odt należy zainstalować moduły Pythona: libxml2, libxslt, np dla Ubuntu:
 > sudo apt-get install python-libxml2
+
 > sudo apt-get install python-libxslt1
 
 Potrzebny jest pakiet npm do zaciągania zależności. W tym celu uruchamiamy npm install -g bower (instaluje bower globalnie - odpowiednik mavena) i bower install. Konfiguracje zależności dla npm i bowera są odpowiednio w plikach package.json i bower.json.
