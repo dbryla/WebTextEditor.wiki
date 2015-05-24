@@ -7,13 +7,13 @@ Lista potrzebnych zależności dla serwera:
 * gevent-websocket (0.2.3)
 * greenlet (0.4.5)
 * mongoengine (0.8.7)
-* Pillow>=2.0.0
-* coverage==3.5
-* html5lib>=0.90
-* httplib2==0.7.6
-* nose==1.0.0
-* pyPdf2==1.19
-* reportlab==2.5
+* Pillow (2.0.0)
+* coverage (3.5)
+* html5lib (0.90)
+* httplib2 (0.7.6)
+* nose (1.0.0)
+* pyPdf2 (1.19)
+* reportlab (2.5)
 
 Aby zainstalować zależności wystarczy zainstalować pipa i użyć komendy:
 > pip install -r requirements.txt
@@ -32,9 +32,6 @@ należy uruchomić bazę opcją _--dbpath_, a jako argument podać ścieżkę, g
 
 Aby uruchomić serwer należy wykonać poniższą komende:
 > sudo python manage.py runserver_socketio
-
-Aby zainstalować zależności potrzebne do biblioteki do eksportu dokumentu należy wykonać poniższą komendę:
-> pip install -r requirements.txt
 
 Aby zainstalować bibliotekę xhtml2pdf do eksportu do pdfa należy użyć polecenia:
 > git clone https://github.com/chrisglass/xhtml2pdf.git
