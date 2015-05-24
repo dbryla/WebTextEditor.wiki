@@ -21,6 +21,10 @@ Aby zainstalować zależności wystarczy zainstalować pipa i użyć komendy:
 W przypadku błędów z kompilacją gevent, należy ściągnąć odpowiednie pliki nagłówkowe dla systemu operacyjnego do Pythona, np dla Ubuntu: 
 > sudo apt-get install python-all-dev
 
+Dla poprawnego działania convertera odt należy zainstalować moduły Pythona: libxml2, libxslt, np dla Ubuntu:
+> sudo apt-get install python-libxml2
+> sudo apt-get install python-libxslt1
+
 Potrzebny jest pakiet npm do zaciągania zależności. W tym celu uruchamiamy npm install -g bower (instaluje bower globalnie - odpowiednik mavena) i bower install. Konfiguracje zależności dla npm i bowera są odpowiednio w plikach package.json i bower.json.
 
 Aby uruchomić bazę należy użyć polecenia: _mongod_.
