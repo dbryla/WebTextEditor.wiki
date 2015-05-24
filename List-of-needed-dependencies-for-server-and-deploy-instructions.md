@@ -7,6 +7,7 @@ Lista potrzebnych zależności dla serwera:
 * gevent-websocket (0.2.3)
 * greenlet (0.4.5)
 * mongoengine (0.8.7)
+* pymongo (2.8.0)
 
 Aby zainstalować zależności wystarczy zainstalować pipa i użyć komendy:
 > pip install -r requirements.txt
