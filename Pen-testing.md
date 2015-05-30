@@ -8,4 +8,4 @@ Scenariusz będzie zakładał przeprowadzanie pięć grup ataków:
 Z powodu nieznalezienia kolejnego możliwego słabego punktu aplikacji, ostatni atak został wybrany z pośród grupy najczęstszych i najbardziej skutecznych ataków. Niestety w naszej aplikacji wydaje się, że szansa na jego powodzenie jest mała, gdyż korzystamy z zewnętrznych bibliotek zabezpieczonych na owe działanie.
 
 
-Related task: https://github.com/dbryla/WebTextEditor/issues/95
+[Issue #95](https://github.com/dbryla/WebTextEditor/issues/95)
