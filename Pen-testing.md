@@ -9,3 +9,4 @@ Z powodu nieznalezienia kolejnego możliwego słabego punktu aplikacji, ostatni 
 
 
 [Issue #95](https://github.com/dbryla/WebTextEditor/issues/95)
+[Raport](https://github.com/dbryla/WebTextEditor/wiki/ZAP-Scanning-Report)
