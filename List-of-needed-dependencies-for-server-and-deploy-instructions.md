@@ -20,10 +20,10 @@ Dla poprawnego działania konwertera odt należy zainstalować moduły Pythona: 
 
 > sudo apt-get install python-libxslt1
 
-Potrzebny jest pakiet npm do zaciągania zależności. W tym celu uruchamiamy:
-> npm install -g bower (instaluje bower globalnie - odpowiednik mavena)
+Potrzebny jest pakiet npm do zaciągania zależności. W tym celu uruchamiamy (instaluje bower globalnie - odpowiednik mavena):
+> npm install -g bower 
 
-> bower install. 
+> bower install
 
 Konfiguracje zależności dla npm i bowera są odpowiednio w plikach package.json i bower.json.
 
