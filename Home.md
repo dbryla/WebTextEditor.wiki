@@ -4,4 +4,7 @@ Welcome to the WebTextEditor wiki!
 
 [Jenkins](http://172.17.84.82:8080/jenkins/)
 
-[Coverage report](http://172.17.84.82:8080/jenkins/job/WebTextEditor/cobertura)
+[Raport pokrycia](http://172.17.84.82:8080/jenkins/job/WebTextEditor/cobertura)
+
+Znane błędy:
+- Formatowanie tekstu działa tylko przy zaznaczeniu tekstu od lewej do prawej.
