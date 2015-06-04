@@ -8,8 +8,7 @@
 7. Jako użytkownik chcę pracować w trybie offline aby móc edytować dokument bez dostępu do Internetu i móc zapisać zmiany w systemie po przejściu w tryb online.
 8. Jako użytkownik chcę założyć konto aby tworzyć własne dokumenty.
 9. Jako użytkownik chcę się zalogować aby mieć dostęp do własnych dokumentów.
-10. Jako użytkownik chcę wyświetlić link do formularza aby móc zaprosić innych użytkowników do jego edycji.
-11. Jako użytkownik chcę wybrać miejsce w dokumencie i przejrzeć w osobnym okienku dysk aby dodać obrazek.
+10. Jako użytkownik chcę wybrać miejsce w dokumencie i móc wstawić dowolny obrazek z internetu.
 12. Jako użytkownik chcę wybrać miejsce na dysku aby zapisać dokument na dysku.
 13. Jako użytkownik chcę wybrać dokument znajdujący się na dysku aby otworzyć go w systemie.
 14. Jako użytkownik chcę wybrać dokument znajdujący się w chmurze google aby zaimportować go do systemu.
@@ -21,8 +20,6 @@ Use case:<br/>
 1. Użytkownik otwiera stronę z edytorem. <br/>
 2. System wyświetla dokument.<br/>
 3. Użytkownik dokonuje edycji dokumentu.<br/>
-
-Przewidywany czas: 1 tydzień.
 
 Zadania:<br/>
 1. Stworzenie globalnego dokumentu w bazie.<br/>
@@ -39,8 +36,6 @@ Use case:<br/>
 2. Użytkownik naciska przycisk wyświetlenia listy jego dokumentów. <br/>
 3. System wyświetla listę dokumentów użytkownika.<br/>
 
-Przewidywany czas 2 dni.
-
 Zadania:<br/>
 1. Stworzenie opcji w GUI do wyświetlenia dokumentów.<br/>
 2. Stworzenie elementu do wyświetlania listy dokumentów.<br/>
@@ -54,8 +49,6 @@ Use case:<br/>
 2. Użytkownik naciska przycisk dodania nowego dokumentu.<br/>
 3. Użytkownik wpisuje nazwę nowego dokumentu.<br/>
 4. System tworzy i wyświetla pusty dokument użytkownikowi.<br/>
-
-Przewidywany czas: 2 dni.
 
 Zadania:<br/>
 1. Stworzenie opcji w GUI do tworzenia nowego dokumentu.<br/>
@@ -71,8 +64,6 @@ Use case:<br/>
 3. Użytkownik wpisuje nową nazwę dla kopii swojego dokumentu.<br/>
 4. System tworzy i wyświetla użytkownikowi kopię dokumentu z nową nazwą.<br/>
 
-Przewidywany czas: 1 dzień.
-
 Zadania:<br/>
 1. Stworzenie opcji w GUI do zapisania dokumentu.<br/>
 2. Stworzenie serwisu umożliwiającego zapisanie dokumentu.<br/>
@@ -85,8 +76,6 @@ Use case:<br/>
 2. Użytkownik wybiera jeden dokument z listy do wczytania.<br/>
 3. System wyświetla dokument wybrany przez użytkownika.<br/>
 
-Przewidywany czas: 1 dzień.
-
 Zadania:<br/>
 1. Podpięcie akcji pod listę do wczytania dokumentu.<br/>
 2. Stworzenie testów do stworzonego kodu.<br/>
@@ -98,8 +87,6 @@ Use case:<br/>
 3. Użytkownik zaznacza tekst, który ma być sformatowany.<br/>
 4. Użytkownik naciska przycisk odpowiedzialny za formatowanie tekstu.<br/>
 5. System wyświetla użytkownikowi dokument odpowiednio sformatowany.<br/>
-
-Przewidywany czas: 1 tydzień.
 
 Zadania: <br/>
 1. Dodanie opcji do GUI z możliwością formatowania tekstu. <br/>
@@ -118,8 +105,6 @@ Use case:<br/>
 5b. Użytkownik anuluje synchronizację.<br/>
 6b. System wyświetla użytkownikowi dokument z serwera.<br/>
 
-Przewidywany czas: 1 tydzień.
-
 ## VIII **Użytkownik może założyć konto.**
 Use case:<br/>
 1. Użytkownik otwiera stronę startową. <br/>
@@ -128,8 +113,6 @@ Use case:<br/>
 4. Użytkownik wypełnia wymagane pola i zatwierdza rejestrację przyciskiem.<br/>
 5a. System tworzy nowe konto z podanymi przez użytkownika danymi.<br/>
 5b. System wyświetla użytkownikowi informację że konto o podanym loginie już istnieje.<br/>
-
-Przewidywany czas: 1 tydzień.
 
 Zadania: <br/>
 1. Stworzenie opcji w GUI do tworzenia konta. <br/>
@@ -146,8 +129,6 @@ Use case:<br/>
 3a. System wyświetla użytkownikowi informację o błędzie wynikającym z nieprawidłowych danych logowania.<br/>
 4. System wyświetla użytkownikowi stronę z przyciskami do tworzenia nowych dokumentów i przeglądania listy istniejących.<br/>
 
-Przewidywany czas: 1 tydzień.
-
 Zadania: <br/>
 1. Stworzenie panelu do logowania zapewniającego autentykacje z systemem. <br/>
 2. Zedytowanie model dokumentu i akcji dla listy dla prywatnych dokumentów. <br/>
@@ -158,12 +139,9 @@ Use case:<br/>
 1. Użytkownik otwiera dokument. <br/>
 2. Użytkownik wybiera myszką miejsce w którym chce wstawić obrazek.<br/>
 3. Użytkownik naciska przycisk dodania obrazka do dokumentu.<br/>
-4. System wyświetla użytkownikowi okienko z wyborem obrazka z dysku.<br/>
-5. Użytkownik przechodzi do katalogu w którym znajduje się obrazek, wybiera obrazek i zatwierdza jego wstawienie.<br/>
-6a. System wstawia wybrany obrazek w wybrane miejsce dokumentu.<br/>
-6b. System wyświetla informację, że wybrany plik ma zły format.<br/>
-
-Przewidywany czas: 3 dni.
+4. System wyświetla użytkownikowi okienko z polem do wklejenia linku do obrazka.<br/>
+5a. System wstawia wybrany obrazek w wybrane miejsce dokumentu.<br/>
+5b. System wyświetla informację, że wybrany plik ma zły format.<br/>
 
 Zadania: <br>
 1. Stworzenie panelu do wybrania obrazka. <br>
@@ -180,8 +158,6 @@ Use case:<br/>
 5a. System wyświetla użytkownikowi wybrany dokument i zapisuje go.<br/>
 5b. System wyświetla informację, że wybrany plik ma zły format lub informację, że nie udało się zaimportować pliku.<br/>
 
-Przewidywany czas: 3 dni.
-
 ## XIII **Użytkownik może wyeksportować dokument do popularnego rozszerzenia na dysk.**
 Use case:<br/>
 1. Użytkownik otwiera dokument. <br/>
@@ -190,8 +166,6 @@ Use case:<br/>
 4. Użytkownik przechodzi do katalogu w którym chce zapisać dokument, nazywa go, wybiera rozszerzenie i zatwierdza jego export.<br/>
 5a. System zapisuje dokument na dysku i wyświetla informację o powodzeniu akcji.<br/>
 5b. System wyświetla informację, że nie udało się wyeksportować pliku.<br/>
-
-Przewidywany czas: 3 dni.
 
 ## XIV **Użytkownik może przeglądać google drive w celu znalezienia dokumentów w chmurze.**
 Use case:<br/>
@@ -202,8 +176,6 @@ Use case:<br/>
 5. System dokonuje autentykacji użytkownika w chmurze.<br/>
 6a. System wyświetla użytkownikowi informację, że podano nieprawidłowe dane logowania.<br/>
 6b. System wyświetla użytkownikowi okienko z listą plików i katalogów w chmurze z możliwością przechodzenia po drzewie katalogów.<br/>
-
-Przewidywany czas: 4 dni.
 
 Zadania:<br>
 1. Stworzenie opcji w GUI do wyświetlenia dokumentu.<br>
@@ -216,8 +188,6 @@ Use case:<br/>
 2. Użytkownik wybiera dokument który ma być wczytany z chmury i zatwierdza przyciskiem.<br/>
 3a. System wyświetla informację, że nie udało się zaimportować pliku z chmury.<br/>
 3b. System wczytuje plik z chmury, wyświetla go użytkownikowi i zapisuje.<br/>
-
-Przewidywany czas: 1 tydzień.
 
 Zadania:<br>
 1. Stworzenie metody podmieniającej zawartość dokumentu na dokument chmury.<br>
@@ -232,8 +202,6 @@ Use case:<br/>
 5. Użytkownik wybiera katalog, nazywa dokument i zatwierdza zapis przyciskiem.<br/>
 6a. System zapisuje plik w chmurze i wyświetla komunikat o powodzeniu akcji.<br/>
 6b. System wyświetla komunikat, że zapis dokumentu w chmurze nie powiódł się.<br/>
-
-Przewidywany czas: 3 dni.
 
 Zadania:<br>
 1. Stworzenie opcji w GUI do zapisania dokumentu.<br>
