@@ -18,6 +18,15 @@ Download entire document content after load file(subscribe to proper channel) re
         text: "<p>Ala ma kota...</p>"
     }
 
+Message recieved from server after someone has changed document content while being in offline mode (those who are online are replacing their content and are shown a proper message) - action **doc**:
+
+    {
+        id: 204551347a1489f70f38ddb5 // document id in hex
+        action: "doc"
+        text: "<p>Ala ma kota...</p>"
+        override_warning: true
+    }
+
 Download list of documents by message structure with action **list**: 
 
     {
