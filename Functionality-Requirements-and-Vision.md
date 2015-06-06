@@ -22,7 +22,7 @@ Wykorzystanie biblioteki socket.io (po stronie serwera django-socketio) do komun
 Do komunikacji z bazą, zostanie wykorzystana biblioteka MongoEngine.
 
 Diagram architektury systemu:
-![](http://student.agh.edu.pl/~jlasisz/arch_diag.jpg)
+![](http://student.agh.edu.pl/~jlasisz/arch_diag_final.jpg)
 
 Klient (javascript, po stronie przeglądarki z użyciem jQuery) oraz serwer (django) komunikują się przy pomocy WebSocketów (biblioteka socket.io po stronie klienckiej, django_socketio po stronie serwera). Dla każdego nowego klienta, który uruchomi aplikację jest tworzony socket przez który komunikuje się z serwerem. Serwer przechowuje dane w bazie dokumentowej (mongoDB) z użyciem biblioteki MongoEngine.
 W ramach pracy w trybie offline zmiany użytkownika na dokumentach będą zapisywane lokalnie i synchronizowane z serwerem w momencie uzyskania połączenia.
