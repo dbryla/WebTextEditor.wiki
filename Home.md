@@ -8,3 +8,4 @@ Welcome to the WebTextEditor wiki!
 
 Znane błędy:
 - Formatowanie tekstu działa tylko przy zaznaczeniu tekstu od lewej do prawej.
+- Po stworzeniu prywatnego dokumentu nie jest on widoczny w liście dokumentów. Aby go zobaczyć należy odświeżyć stronę. 
