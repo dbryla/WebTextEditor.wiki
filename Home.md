@@ -9,3 +9,4 @@ Welcome to the WebTextEditor wiki!
 Znane błędy:
 - Formatowanie tekstu działa tylko przy zaznaczeniu tekstu od lewej do prawej.
 - Po stworzeniu prywatnego dokumentu nie jest on widoczny w liście dokumentów. Aby go zobaczyć należy odświeżyć stronę. 
+- Wyłączenie wypunktowania (poprzez wciśnięcie przycisku) lub włączenie kolejnego może spowodować różne nieprzewidywalne zachowania w edytorze.
